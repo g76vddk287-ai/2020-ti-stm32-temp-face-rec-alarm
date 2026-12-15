@@ -1,2 +1,1 @@
-# simple-temperature-alarm
-基于STM32单片机的简易温度测量与超限报警系统。| A simple temperature measurement and over-limit alarm system based on [Keil].
+2020 TI Cup contest｜STM32 temperature measurement & face recognition alarm system
